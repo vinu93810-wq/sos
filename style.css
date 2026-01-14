@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 200vh;
+  background: #f2f2f2;
+}
+
+/* SOS BUTTON */
+#sosBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: none;
+  background: red;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 9999;
+}
+
+/* MODAL BACKDROP */
+#sosModal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+}
+
+/* MODAL BOX */
+.modal {
+  background: #fff;
+  width: 90%;
+  max-width: 400px;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.location-box {
+  background: #eee;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#cancelBtn {
+  background: #333;
+  color: #fff;
+}
+
+#waBtn {
+  background: #25D366;
+  color: white;
+}
+
+.emergency-actions button:nth-child(2) {
+  background: #1e90ff;
+  color: white;
+}
+
+.emergency-actions button:nth-child(3) {
+  background: #ff4757;
+  color: white;
+}
