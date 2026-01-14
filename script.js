@@ -61,7 +61,7 @@ waBtn.addEventListener("click", () => {
     return;
   }
 
-  const phone = "7780465557"; // CHANGE THIS
+  const phone = "9381012092"; // CHANGE THIS
   const msg = `
 🚨 SOS ALERT 🚨
 I need help immediately.
